@@ -63,6 +63,12 @@ function endpoint(suffix = '') {
   return '/moon/panels/' + current.panel.id + suffix;
 }
 
+window.__moondeskPanel = () => current.panel;
+
+function notifyPanel() {
+  document.dispatchEvent(new CustomEvent('moondesk:panel', {detail: current.panel}));
+}
+
 function sourceUrl(layer, download = false) {
   const query = new URLSearchParams();
   if (current.saved) query.set('report', current.saved.id);
@@ -288,6 +294,7 @@ async function activate(panel) {
   map.height = panel.height;
   localStorage.setItem('moondesk-panel', panel.id);
   announceMap(directions.point);
+  notifyPanel();
   await Promise.all([refreshLibrary(), refresh()]);
 }
 
@@ -410,6 +417,7 @@ byId('save').onclick = safe(async () => {
   const {panel, report} = await json(endpoint('/reports'), 'POST', snapshot());
   if (current.panel.id !== panel.id) return;
   current.panel = panel;
+  notifyPanel();
   await openReport(report.id);
   status('已保存检查。');
 });

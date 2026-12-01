@@ -6,6 +6,7 @@
 <title>MoonDesk · 月面照片检查</title>
 <link rel="stylesheet" href="{{ url_for('static', filename='moon.css') }}">
 <script defer src="{{ url_for('static', filename='moon.js') }}"></script>
+<script defer src="{{ url_for('static', filename='handoff.js') }}"></script>
 </head>
 <body>
 <header class="masthead">
@@ -62,6 +63,31 @@
     </div>
     <div id="exports" hidden><a id="csv" download>下载 CSV</a><a id="overlay" download>下载标记图</a></div>
     <div class="table-wrap"><table><thead id="columns"></thead><tbody id="rows"></tbody></table><p id="empty-rows" hidden>检查窗内没有符合设置的记录。</p></div>
+  </section>
+  <section id="handoff-desk" class="handoff" hidden>
+    <div class="result-head">
+      <div>
+        <h2>亮纹复找交接</h2>
+        <p>同一原照、同向同端点的一条水平短剖线，按低、中、高三档门槛各选一份亮度剖线存档。连续亮站算一纹，先在第一档编号，之后逐档当场签交接条。</p>
+      </div>
+    </div>
+    <div class="handoff-form">
+      <label>第一档存档 <select id="h-tier1"></select></label>
+      <label>第二档存档 <select id="h-tier2"></select></label>
+      <label>第三档存档 <select id="h-tier3"></select></label>
+      <button id="h-build" class="primary">签发交接账本</button>
+    </div>
+    <p id="h-note" class="h-note" aria-live="polite"></p>
+    <div class="handoff-columns">
+      <section class="h-card">
+        <h2>已存账本</h2>
+        <div id="h-ledgers"></div>
+      </section>
+      <section class="h-card h-detail-card">
+        <h2>账本内容</h2>
+        <div id="h-detail"><p>选择或新建一份交接账本后，在此查看各档亮纹、交接条、复找号证据与中档峰值归属。</p></div>
+      </section>
+    </div>
   </section>
   <section id="empty" class="empty"><span class="lunar-icon" aria-hidden="true"></span><h2>导入第一张月面照片</h2><p>使用 PNG 或 JPEG。可附上一张已对齐、同尺寸的对照照片。</p></section>
 </main>

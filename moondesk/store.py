@@ -48,7 +48,8 @@ class Library:
         self.panels = self.root / "panels"
         self.blobs = self.root / "images"
         self.reports = self.root / "reports"
-        for directory in (self.panels, self.blobs, self.reports):
+        self.handoffs = self.root / "handoffs"
+        for directory in (self.panels, self.blobs, self.reports, self.handoffs):
             directory.mkdir(parents=True, exist_ok=True)
         self.lock = RLock()
 
@@ -132,3 +133,22 @@ class Library:
         if not any(entry["id"] == report_id for entry in record["reports"]):
             raise NotFound("找不到这份检查记录。")
         return read_document(self.reports / f"{report_id}.json")
+
+    def handoff_path(self, handoff_id):
+        return self.handoffs / f"{identifier(handoff_id)}.json"
+
+    def handoff(self, handoff_id):
+        return read_document(self.handoff_path(handoff_id))
+
+    def list_handoffs(self, panel_id):
+        entries = (read_document(path) for path in self.handoffs.glob("*.json"))
+        owned = (entry for entry in entries if entry.get("panel_id") == panel_id)
+        return sorted(owned, key=lambda entry: (entry["created"], entry["id"]), reverse=True)
+
+    def save_handoff(self, ledger):
+        with self.lock:
+            record = {
+                **ledger, "id": uuid4().hex, "created": stamp(),
+            }
+            write_document(self.handoff_path(record["id"]), record)
+        return record

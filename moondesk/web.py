@@ -4,10 +4,11 @@ from io import BytesIO
 from pathlib import Path
 
 from flask import Blueprint, Response, jsonify, render_template, request, send_file
+from werkzeug.exceptions import NotFound
 
 from image_lab.validation import Invalid
 
-from . import analysis, demo, frame, model, output
+from . import analysis, demo, frame, handoff, model, output
 from .store import Library
 
 
@@ -150,5 +151,51 @@ def install(app, root):
     def saved_overlay(panel_id, report_id):
         report = library.report(panel_id, report_id)
         return png(output.overlay(library, report, report), "moon-inspection.png" if "download" in request.args else None)
+
+    @proof.post("/panels/<panel_id>/handoffs")
+    def create_handoff(panel_id):
+        panel = library.panel(panel_id)
+        chosen = payload()
+        report_ids = chosen.get("reports")
+        if not isinstance(report_ids, list) or len(report_ids) != 3:
+            raise Invalid("请按低、中、高三档的顺序提供三份剖线存档号。")
+        reports = [library.report(panel_id, report_id) for report_id in report_ids]
+        ledger = handoff.build_ledger(reports, report_ids, panel)
+        saved = library.save_handoff(ledger)
+        return jsonify(saved), 201
+
+    @proof.get("/panels/<panel_id>/handoffs")
+    def handoff_list(panel_id):
+        library.panel(panel_id)
+        return jsonify(library.list_handoffs(panel_id))
+
+    @proof.get("/panels/<panel_id>/handoffs/<handoff_id>")
+    def handoff_detail(panel_id, handoff_id):
+        ledger = library.handoff(handoff_id)
+        if ledger.get("panel_id") != panel_id:
+            raise NotFound("找不到这份交接账本。")
+        return jsonify(ledger)
+
+    @proof.get("/panels/<panel_id>/handoffs/<handoff_id>/slips/<slip_id>")
+    def handoff_slip(panel_id, handoff_id, slip_id):
+        ledger = library.handoff(handoff_id)
+        if ledger.get("panel_id") != panel_id:
+            raise NotFound("找不到这份交接账本。")
+        slip = handoff.find_slip(ledger, slip_id)
+        return jsonify(slip)
+
+    @proof.get("/panels/<panel_id>/handoffs/<handoff_id>/numbers/<int:number>")
+    def handoff_number(panel_id, handoff_id, number):
+        ledger = library.handoff(handoff_id)
+        if ledger.get("panel_id") != panel_id:
+            raise NotFound("找不到这份交接账本。")
+        entry = handoff.find_number(ledger, number)
+        slips = handoff.number_slips(ledger, number)
+        peak = next((reading for reading in ledger["peak_readings"]
+                     if reading.get("number") == number and reading["kind"] == "individual"), None)
+        merged = [reading for reading in ledger["peak_readings"]
+                  if number in reading.get("numbers", []) and reading["kind"] == "merged"]
+        return jsonify(number_record=entry, slips=slips,
+                       individual_peak=peak, merged_peak_readings=merged)
 
     app.register_blueprint(proof)
