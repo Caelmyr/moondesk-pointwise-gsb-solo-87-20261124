@@ -1,0 +1,18 @@
+{
+  "title": "月坑教学模型直剖线 · 西东双灯示例工卡",
+  "stations": [
+    {"id": "S1", "heights": [1, 2, 3], "west": "lit", "east": "shadow"},
+    {"id": "S2", "heights": [1, 2, 3], "west": "lit", "east": "lit"},
+    {"id": "S3", "heights": [0, 1, 2], "west": null, "east": "lit"},
+    {"id": "S4", "heights": [0, 1, 2], "west": "shadow", "east": "lit"},
+    {"id": "S5", "heights": [1, 2, 3], "west": "lit", "east": "lit"}
+  ],
+  "lights": {
+    "west": {"rise": 1.0},
+    "east": {"rise": 1.0}
+  },
+  "recheck": {
+    "full": {"rise": 0.5, "window": ["S1", "S2", "S3", "S4", "S5"]},
+    "window": {"rise": 1.5, "window": ["S2", "S3", "S4"]}
+  }
+}

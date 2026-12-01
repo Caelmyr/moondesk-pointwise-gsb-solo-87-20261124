@@ -4,10 +4,12 @@ from io import BytesIO
 from pathlib import Path
 
 from flask import Blueprint, Response, jsonify, render_template, request, send_file
+from werkzeug.exceptions import Conflict
 
 from image_lab.validation import Invalid
 
-from . import analysis, demo, frame, model, output
+from . import analysis, demo, frame, model, output, ridge
+from .ridge_book import InvalidState, RidgeBook
 from .store import Library
 
 
@@ -22,6 +24,7 @@ def png(data, filename=None):
 
 def install(app, root):
     library = Library(root)
+    ridge_book = RidgeBook(root)
     proof = Blueprint("proof", __name__, url_prefix="/moon")
 
     @app.get("/")
@@ -150,5 +153,41 @@ def install(app, root):
     def saved_overlay(panel_id, report_id):
         report = library.report(panel_id, report_id)
         return png(output.overlay(library, report, report), "moon-inspection.png" if "download" in request.args else None)
+
+    # ---- 月坑直剖线双灯工单：求解、复查取舍、回片核验 ----
+
+    @proof.get("/ridge/cases")
+    def ridge_cases():
+        return jsonify(ridge_book.list_cases())
+
+    @proof.post("/ridge/cases")
+    def ridge_open():
+        record = ridge_book.open_case(payload())
+        return jsonify(record), 201
+
+    @proof.get("/ridge/cases/<case_id>")
+    def ridge_case(case_id):
+        return jsonify(ridge_book.case(case_id))
+
+    @proof.post("/ridge/cases/<case_id>/recheck")
+    def ridge_recheck(case_id):
+        try:
+            return jsonify(ridge_book.issue_recheck(case_id))
+        except InvalidState as exc:
+            raise Conflict(str(exc)) from None
+
+    @proof.post("/ridge/cases/<case_id>/returns")
+    def ridge_return(case_id):
+        try:
+            record, entry = ridge_book.accept_return(case_id, payload())
+        except InvalidState as exc:
+            raise Conflict(str(exc)) from None
+        return jsonify({"panel": record, "return": entry}), 201
+
+    @proof.post("/ridge/preview")
+    def ridge_preview():
+        """不落档地求解一张工卡，供前台先看矛盾与可行剖线。"""
+        card = ridge.parse_workcard(payload())
+        return jsonify({"card": card, "solution": ridge.solve(card)})
 
     app.register_blueprint(proof)

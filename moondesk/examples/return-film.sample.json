@@ -1,0 +1,12 @@
+{
+  "plan_id": "回填工单里的 plan_id",
+  "lamp": {"side": "east", "rise": 0.5},
+  "window": ["S1", "S2", "S3", "S4", "S5"],
+  "observations": {
+    "S1": "lit",
+    "S2": "lit",
+    "S3": "lit",
+    "S4": "shadow",
+    "S5": "lit"
+  }
+}

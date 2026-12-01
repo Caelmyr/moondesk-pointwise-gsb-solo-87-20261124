@@ -18,3 +18,38 @@ MoonDesk 是用于比较同一次观测的短长曝光照片、检查月盘亮�
 支持不透明、单帧 PNG 和 JPEG。单张上传最大 14 MiB，图像至少 8×8，总像素至多 400 万。载入的练习是带近似月壤纹理的合成素材。
 
 受光统计是显示亮度的图面测量。它受曝光、门槛和月盘标记影响，不用于精密月相或地形推算。标记使用像素坐标，角面积由输入的像素尺度计算。本地服务只绑定 127.0.0.1。
+
+## 月坑直剖线双灯工单
+
+`moondesk/ridge.py` 按工卡求解一段直剖线的真实整格高度，规则与纸卡一致：
+
+- 工卡自西向东至多六个等距取样站，每站至多五个可卡住的整格高度；西灯、东灯各给“每横走一站的应有上升格数”。
+- 站 `i` 在某灯下进影，当且仅当灯侧另一站 `j` 满足 `h[j] - h[i] > rise·|i-j|`；刚好擦边（相等）仍算亮。缺拍站没有亮暗观察、不参与该灯约束，但其真实高度仍在剖线上、仍会挡光。
+- 模型各次拍照不动，同一站在西灯、东灯和任何复查照片下共用同一高度；求解器枚举同时满足两张照片全部有效观察的剖线，不能逐站各取一个旧解。
+- 两张单看都成立却拼不出同一地形时，区分“逐站高度断档（point）”与“各站范围都有交、跨站影线耦合无解（coupling）”两类矛盾并指明站点。
+
+复查工单（`moondesk/ridge_book.py`、`moondesk/ridge_cli.py`）落实“拆台前只准再收一份原照”：
+
+- 前台只有两种组合：高角东灯拍整槽（覆盖全部原站，但整槽全亮时可能一条候选也减不掉），或等低角东灯只开中部窄窗（分辨力更强，但交不齐两侧原位；窄窗只限定相机拍到的站，不遮灯，窗外真实地形仍挡光）。
+- 实拍窗口只能用一次。决策按两组合在当前可行剖线集上的**最坏剩余候选数**取舍：窄窗严格更优才牺牲两侧覆盖选窄窗，否则保整槽实证；原解已唯一时保整槽。实际选择与“无法保证”逐条写进原报告。
+- 回片按随片记录核同格实照的原行、实际灯位（灯侧与 rise）和取景范围。灯位或站位不合直接拒收，不消耗实拍窗口、不动原证；合证回片只能在新旧共同交集上缩解，交集仅剩一条才签定形，窄窗定形不得按全槽名义放行；与全部旧解冲突的回片留痕但保留原证待人工复核。
+
+命令行入口（数据目录由 `MOONDESK_DATA` 或 `--data` 指定）：
+
+```bash
+python -m moondesk.ridge_cli demo                 # 内置样例走完整流程
+python -m moondesk.ridge_cli open 工卡.json        # 登记工卡并求双灯共用剖线
+python -m moondesk.ridge_cli recheck <case_id>    # 决定并开出唯一一次复查工单
+python -m moondesk.ridge_cli return <case_id> 回片.json
+python -m moondesk.ridge_cli list
+```
+
+HTTP 接口挂在 `/moon/ridge/` 下：`POST /ridge/preview` 不落档求解，`POST /ridge/cases` 开卡，`POST /ridge/cases/<id>/recheck` 开复查单，`POST /ridge/cases/<id>/returns` 收回片。原亮暗横扫、点读和普通报告接口不受影响。
+
+测试：
+
+```bash
+PYTHONPATH=. python moondesk/tests/test_ridge.py
+PYTHONPATH=. python moondesk/tests/test_ridge_book.py
+PYTHONPATH=. python moondesk/tests/test_ridge_api.py
+```
