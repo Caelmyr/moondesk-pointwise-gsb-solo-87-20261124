@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoonDesk · 三闪移动单</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='moon.css') }}">
+<script defer src="{{ url_for('static', filename='flash.js') }}"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="/flash-desk"><span class="lunar-icon" aria-hidden="true"></span>三闪移动单</a>
+  <p id="status" role="status">建单后沿工卡步向量装台，三闪同片。</p>
+  <div class="header-actions">
+    <a href="/">月面检查 ↗</a>
+    <button id="new-sheet" class="primary">新建移动单</button>
+  </div>
+</header>
+<main>
+  <div class="headline">
+    <h1>三闪移动单 · 固定像元条纹规避</h1>
+    <p>80×80 教学卡 · 步长 5 像素 · 散布差容差 0.1 像素² · 两方向新增方差上限 7 像素²</p>
+  </div>
+  <nav id="sheet-list" class="library" aria-label="移动单列表"></nav>
+
+  <div id="desk" class="desk" hidden>
+    <section class="plate" aria-label="移动单工作台">
+      <div class="toolbar">
+        <div class="switches" aria-label="原照">
+          <button data-img="static">静置原照</button>
+          <button data-img="flash">三闪原照</button>
+          <button data-img="recheck">同格回照</button>
+        </div>
+        <a id="download" download>下载当前原照</a>
+      </div>
+      <div class="stage flash-stage"><canvas id="plate" width="480" height="480" aria-label="80×80 教学原片"></canvas></div>
+      <p id="plate-note" class="map-footer-note">原片 80×80，放大 6 倍显示，网格即同格坐标。</p>
+    </section>
+
+    <aside>
+      <section class="settings">
+        <h2>装台与流程</h2>
+        <label>方向偏好
+          <select id="prefer"><option value="horizontal">沿 x 轴（保横纹）</option>
+          <option value="vertical">沿 y 轴（保竖纹）</option></select>
+        </label>
+        <div class="header-actions">
+          <button id="plan">重新规划</button>
+          <button id="shoot" class="primary">拍摄并保存检查</button>
+        </div>
+        <div class="header-actions">
+          <button id="recheck-synth">合成同格回照</button>
+          <label class="file-button">导入回照<input type="file" id="recheck-file" accept="image/png,image/jpeg" hidden></label>
+        </div>
+        <button id="verify" class="primary">枚举相容向量并核签</button>
+      </section>
+
+      <section class="archive">
+        <h2>规划与承诺</h2>
+        <pre id="plan-view" class="json-view"></pre>
+      </section>
+      <section class="archive">
+        <h2>点读与散布</h2>
+        <pre id="measure-view" class="json-view"></pre>
+      </section>
+      <section class="archive">
+        <h2>核签结论</h2>
+        <pre id="verify-view" class="json-view"></pre>
+      </section>
+    </aside>
+  </div>
+
+  <section id="empty" class="empty">
+    <span class="lunar-icon" aria-hidden="true"></span>
+    <h2>新建一张三闪移动单</h2>
+    <p>系统按工卡步长与两方向方差上限给出可承诺的共用步向量，再驱动拍摄、回照与核签。</p>
+  </section>
+</main>
+</body>
+</html>
