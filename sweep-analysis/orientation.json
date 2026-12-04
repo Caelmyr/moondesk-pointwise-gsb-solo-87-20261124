@@ -1,0 +1,534 @@
+{
+  "datum-east.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          61.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          33.061,
+          33.021
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.0508
+      },
+      "yellow": {
+        "px": [
+          126.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          32.973,
+          32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          248.8,
+          135.8
+        ],
+        "pixels": 15,
+        "cam_estimates": [
+          33.053,
+          33.031
+        ],
+        "lat_back_calc": 16.025,
+        "depth_w": 0.8976
+      }
+    },
+    "route": {
+      "start_pink": null,
+      "end_green": null,
+      "cap_purple": null
+    },
+    "camera_meridian_deg": 33.01,
+    "cam_spread_deg": 0.138
+  },
+  "datum-front.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          87.5,
+          145.5
+        ],
+        "pixels": 16,
+        "cam_estimates": [
+          0.091,
+          0.087
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.5737
+      },
+      "yellow": {
+        "px": [
+          200.0,
+          218.73
+        ],
+        "pixels": 15,
+        "cam_estimates": [
+          0.0,
+          0.0
+        ],
+        "lat_back_calc": -17.938,
+        "depth_w": 0.9514
+      },
+      "cyan": {
+        "px": [
+          310.5,
+          135.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -0.05,
+          -0.087
+        ],
+        "lat_back_calc": 16.061,
+        "depth_w": 0.5638
+      }
+    },
+    "route": {
+      "start_pink": null,
+      "end_green": null,
+      "cap_purple": null
+    },
+    "camera_meridian_deg": 0.007,
+    "cam_spread_deg": 0.178
+  },
+  "datum-west.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          150.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -33.027,
+          -33.034
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.9134
+      },
+      "yellow": {
+        "px": [
+          273.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -32.973,
+          -32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          336.38,
+          135.62
+        ],
+        "pixels": 13,
+        "cam_estimates": [
+          -33.653,
+          -34.54
+        ],
+        "lat_back_calc": 16.102,
+        "depth_w": 0.0245
+      }
+    },
+    "route": {
+      "start_pink": null,
+      "end_green": null,
+      "cap_purple": null
+    },
+    "camera_meridian_deg": -33.358,
+    "cam_spread_deg": 1.618
+  },
+  "east-return-cap-crossing.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          61.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          33.061,
+          33.021
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.0508
+      },
+      "yellow": {
+        "px": [
+          126.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          32.973,
+          32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          248.8,
+          135.8
+        ],
+        "pixels": 15,
+        "cam_estimates": [
+          33.053,
+          33.031
+        ],
+        "lat_back_calc": 16.025,
+        "depth_w": 0.8976
+      }
+    },
+    "route": {
+      "start_pink": {
+        "px": [
+          148.53,
+          101.87
+        ],
+        "pixels": 15
+      },
+      "end_green": {
+        "px": [
+          251.5,
+          101.71
+        ],
+        "pixels": 14
+      },
+      "cap_purple": {
+        "px": [
+          200.0,
+          96.5
+        ],
+        "pixels": 16
+      }
+    },
+    "camera_meridian_deg": 33.01,
+    "cam_spread_deg": 0.138
+  },
+  "east-return-clear.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          61.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          33.061,
+          33.021
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.0508
+      },
+      "yellow": {
+        "px": [
+          126.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          32.973,
+          32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          248.8,
+          135.8
+        ],
+        "pixels": 15,
+        "cam_estimates": [
+          33.053,
+          33.031
+        ],
+        "lat_back_calc": 16.025,
+        "depth_w": 0.8976
+      }
+    },
+    "route": {
+      "start_pink": {
+        "px": [
+          147.0,
+          108.5
+        ],
+        "pixels": 16
+      },
+      "end_green": {
+        "px": [
+          253.0,
+          108.5
+        ],
+        "pixels": 16
+      },
+      "cap_purple": {
+        "px": [
+          200.0,
+          96.5
+        ],
+        "pixels": 16
+      }
+    },
+    "camera_meridian_deg": 33.01,
+    "cam_spread_deg": 0.138
+  },
+  "west-return-cap-crossing.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          150.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -33.027,
+          -33.034
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.9134
+      },
+      "yellow": {
+        "px": [
+          273.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -32.973,
+          -32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          336.38,
+          135.62
+        ],
+        "pixels": 13,
+        "cam_estimates": [
+          -33.653,
+          -34.54
+        ],
+        "lat_back_calc": 16.102,
+        "depth_w": 0.0245
+      }
+    },
+    "route": {
+      "start_pink": {
+        "px": [
+          148.53,
+          101.87
+        ],
+        "pixels": 15
+      },
+      "end_green": {
+        "px": [
+          251.47,
+          101.87
+        ],
+        "pixels": 15
+      },
+      "cap_purple": {
+        "px": [
+          200.0,
+          96.5
+        ],
+        "pixels": 16
+      }
+    },
+    "camera_meridian_deg": -33.358,
+    "cam_spread_deg": 1.618
+  },
+  "west-return-clear.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          150.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -33.027,
+          -33.034
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.9134
+      },
+      "yellow": {
+        "px": [
+          273.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -32.973,
+          -32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          336.38,
+          135.62
+        ],
+        "pixels": 13,
+        "cam_estimates": [
+          -33.653,
+          -34.54
+        ],
+        "lat_back_calc": 16.102,
+        "depth_w": 0.0245
+      }
+    },
+    "route": {
+      "start_pink": {
+        "px": [
+          147.0,
+          108.5
+        ],
+        "pixels": 16
+      },
+      "end_green": {
+        "px": [
+          253.0,
+          108.5
+        ],
+        "pixels": 16
+      },
+      "cap_purple": {
+        "px": [
+          200.0,
+          96.5
+        ],
+        "pixels": 16
+      }
+    },
+    "camera_meridian_deg": -33.358,
+    "cam_spread_deg": 1.618
+  },
+  "west-return-missing-end.png": {
+    "disk_fit": {
+      "cx": 200.0,
+      "cy": 175.0,
+      "rx": 142.0,
+      "ry": 142.0
+    },
+    "orientation": {
+      "orange": {
+        "px": [
+          150.29,
+          145.5
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -33.027,
+          -33.034
+        ],
+        "lat_back_calc": 11.99,
+        "depth_w": 0.9134
+      },
+      "yellow": {
+        "px": [
+          273.5,
+          218.71
+        ],
+        "pixels": 14,
+        "cam_estimates": [
+          -32.973,
+          -32.923
+        ],
+        "lat_back_calc": -17.93,
+        "depth_w": 0.7983
+      },
+      "cyan": {
+        "px": [
+          336.38,
+          135.62
+        ],
+        "pixels": 13,
+        "cam_estimates": [
+          -33.653,
+          -34.54
+        ],
+        "lat_back_calc": 16.102,
+        "depth_w": 0.0245
+      }
+    },
+    "route": {
+      "start_pink": {
+        "px": [
+          148.53,
+          101.87
+        ],
+        "pixels": 15
+      },
+      "end_green": null,
+      "cap_purple": {
+        "px": [
+          200.0,
+          96.5
+        ],
+        "pixels": 16
+      }
+    },
+    "camera_meridian_deg": -33.358,
+    "cam_spread_deg": 1.618
+  }
+}

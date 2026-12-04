@@ -1,0 +1,682 @@
+{
+  "fitted_meridians": {
+    "datum-east.png": {
+      "cam_deg": 33.0289,
+      "fit_std_deg": 0.0397,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            61.285714285714285,
+            145.5
+          ],
+          "cam_from_peg": 33.0612
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            126.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": 32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            248.8,
+            135.8
+          ],
+          "cam_from_peg": 33.0526
+        }
+      ]
+    },
+    "datum-front.png": {
+      "cam_deg": 0.0138,
+      "fit_std_deg": 0.0585,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            87.5,
+            145.5
+          ],
+          "cam_from_peg": 0.0913
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            200.0,
+            218.73333333333332
+          ],
+          "cam_from_peg": 0.0
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            310.5,
+            135.71428571428572
+          ],
+          "cam_from_peg": -0.0499
+        }
+      ]
+    },
+    "datum-west.png": {
+      "cam_deg": -33.2176,
+      "fit_std_deg": 0.3084,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            150.28571428571428,
+            145.5
+          ],
+          "cam_from_peg": -33.0274
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            273.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": -32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            336.38461538461536,
+            135.6153846153846
+          ],
+          "cam_from_peg": -33.6526
+        }
+      ]
+    },
+    "east-return-cap-crossing.png": {
+      "cam_deg": 33.0289,
+      "fit_std_deg": 0.0397,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            61.285714285714285,
+            145.5
+          ],
+          "cam_from_peg": 33.0612
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            126.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": 32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            248.8,
+            135.8
+          ],
+          "cam_from_peg": 33.0526
+        }
+      ]
+    },
+    "east-return-clear.png": {
+      "cam_deg": 33.0289,
+      "fit_std_deg": 0.0397,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            61.285714285714285,
+            145.5
+          ],
+          "cam_from_peg": 33.0612
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            126.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": 32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            248.8,
+            135.8
+          ],
+          "cam_from_peg": 33.0526
+        }
+      ]
+    },
+    "west-return-cap-crossing.png": {
+      "cam_deg": -33.2176,
+      "fit_std_deg": 0.3084,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            150.28571428571428,
+            145.5
+          ],
+          "cam_from_peg": -33.0274
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            273.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": -32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            336.38461538461536,
+            135.6153846153846
+          ],
+          "cam_from_peg": -33.6526
+        }
+      ]
+    },
+    "west-return-clear.png": {
+      "cam_deg": -33.2176,
+      "fit_std_deg": 0.3084,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            150.28571428571428,
+            145.5
+          ],
+          "cam_from_peg": -33.0274
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            273.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": -32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            336.38461538461536,
+            135.6153846153846
+          ],
+          "cam_from_peg": -33.6526
+        }
+      ]
+    },
+    "west-return-missing-end.png": {
+      "cam_deg": -33.2176,
+      "fit_std_deg": 0.3084,
+      "per_peg": [
+        {
+          "peg": [
+            -54,
+            12
+          ],
+          "px": [
+            150.28571428571428,
+            145.5
+          ],
+          "cam_from_peg": -33.0274
+        },
+        {
+          "peg": [
+            0,
+            -18
+          ],
+          "px": [
+            273.5,
+            218.71428571428572
+          ],
+          "cam_from_peg": -32.9729
+        },
+        {
+          "peg": [
+            54,
+            16
+          ],
+          "px": [
+            336.38461538461536,
+            135.6153846153846
+          ],
+          "cam_from_peg": -33.6526
+        }
+      ]
+    }
+  },
+  "envelopes": {
+    "West-33": {
+      "feasible_cam_range_deg": [
+        -46.368,
+        -19.632
+      ],
+      "max_abs_lon_offset_deg": 38.368,
+      "evaluations": {
+        "front": {
+          "cam_deg": 0.0,
+          "min_mu_grid": 0.439323,
+          "margin_above_0.65": -0.210677,
+          "passes_guard": false,
+          "corners": {
+            "lon-58,lat27": 0.472162,
+            "lon-58,lat34": 0.439323,
+            "lon-8,lat27": 0.882335,
+            "lon-8,lat34": 0.820969
+          },
+          "inside_rig_range": true
+        },
+        "west_datum": {
+          "cam_deg": -33.0,
+          "min_mu_grid": 0.751363,
+          "margin_above_0.65": 0.101363,
+          "passes_guard": true,
+          "corners": {
+            "lon-58,lat27": 0.807526,
+            "lon-58,lat34": 0.751363,
+            "lon-8,lat27": 0.807526,
+            "lon-8,lat34": 0.751363
+          },
+          "inside_rig_range": true
+        },
+        "east_datum": {
+          "cam_deg": 33.0,
+          "min_mu_grid": -0.01555,
+          "margin_above_0.65": -0.66555,
+          "passes_guard": false,
+          "corners": {
+            "lon-58,lat27": -0.01555,
+            "lon-58,lat34": -0.014469,
+            "lon-8,lat27": 0.672451,
+            "lon-8,lat34": 0.625683
+          },
+          "inside_rig_range": true
+        }
+      }
+    },
+    "East+33": {
+      "feasible_cam_range_deg": [
+        19.632,
+        46.368
+      ],
+      "max_abs_lon_offset_deg": 38.368,
+      "evaluations": {
+        "front": {
+          "cam_deg": 0.0,
+          "min_mu_grid": 0.439323,
+          "margin_above_0.65": -0.210677,
+          "passes_guard": false,
+          "corners": {
+            "lon8,lat27": 0.882335,
+            "lon8,lat34": 0.820969,
+            "lon58,lat27": 0.472162,
+            "lon58,lat34": 0.439323
+          },
+          "inside_rig_range": true
+        },
+        "west_datum": {
+          "cam_deg": -33.0,
+          "min_mu_grid": -0.01555,
+          "margin_above_0.65": -0.66555,
+          "passes_guard": false,
+          "corners": {
+            "lon8,lat27": 0.672451,
+            "lon8,lat34": 0.625683,
+            "lon58,lat27": -0.01555,
+            "lon58,lat34": -0.014469
+          },
+          "inside_rig_range": true
+        },
+        "east_datum": {
+          "cam_deg": 33.0,
+          "min_mu_grid": 0.751363,
+          "margin_above_0.65": 0.101363,
+          "passes_guard": true,
+          "corners": {
+            "lon8,lat27": 0.807526,
+            "lon8,lat34": 0.751363,
+            "lon58,lat27": 0.807526,
+            "lon58,lat34": 0.751363
+          },
+          "inside_rig_range": true
+        }
+      }
+    }
+  },
+  "route_checks": {
+    "east-return-cap-crossing.png": {
+      "cam_deg": 33.0289,
+      "pegs": {
+        "start_pink": {
+          "px": [
+            148.53,
+            101.87
+          ],
+          "pixels": 15,
+          "lonlat": [
+            8.0154,
+            30.999
+          ]
+        },
+        "end_green": {
+          "px": [
+            251.5,
+            101.71
+          ],
+          "pixels": 14,
+          "lonlat": [
+            58.0799,
+            31.0708
+          ]
+        },
+        "cap_purple": {
+          "px": [
+            200.0,
+            96.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            33.0289,
+            33.5605
+          ]
+        }
+      },
+      "arc": {
+        "short_arc_length_deg": 42.5149,
+        "min_angular_distance_to_cap_deg_analytic": 0.0263,
+        "min_angular_distance_dense_sample": 0.0263,
+        "closest_location": "interior",
+        "cap_border_radius_deg": 1.0,
+        "clearance_to_border_deg": -0.9737,
+        "touches_or_enters_cap": true
+      },
+      "peg_envelope_membership": {
+        "West-33": {
+          "start_pink": false,
+          "end_green": false,
+          "cap_purple": false
+        },
+        "East+33": {
+          "start_pink": true,
+          "end_green": false,
+          "cap_purple": true
+        }
+      }
+    },
+    "east-return-clear.png": {
+      "cam_deg": 33.0289,
+      "pegs": {
+        "start_pink": {
+          "px": [
+            147.0,
+            108.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            8.0411,
+            27.9246
+          ]
+        },
+        "end_green": {
+          "px": [
+            253.0,
+            108.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            58.0167,
+            27.9246
+          ]
+        },
+        "cap_purple": {
+          "px": [
+            200.0,
+            96.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            33.0289,
+            33.5605
+          ]
+        }
+      },
+      "arc": {
+        "short_arc_length_deg": 43.8312,
+        "min_angular_distance_to_cap_deg_analytic": 3.2432,
+        "min_angular_distance_dense_sample": 3.2432,
+        "closest_location": "interior",
+        "cap_border_radius_deg": 1.0,
+        "clearance_to_border_deg": 2.2432,
+        "touches_or_enters_cap": false
+      },
+      "peg_envelope_membership": {
+        "West-33": {
+          "start_pink": false,
+          "end_green": false,
+          "cap_purple": false
+        },
+        "East+33": {
+          "start_pink": true,
+          "end_green": false,
+          "cap_purple": true
+        }
+      }
+    },
+    "west-return-cap-crossing.png": {
+      "cam_deg": -33.2176,
+      "pegs": {
+        "start_pink": {
+          "px": [
+            148.53,
+            101.87
+          ],
+          "pixels": 15,
+          "lonlat": [
+            -58.2311,
+            30.999
+          ]
+        },
+        "end_green": {
+          "px": [
+            251.47,
+            101.87
+          ],
+          "pixels": 15,
+          "lonlat": [
+            -8.2041,
+            30.999
+          ]
+        },
+        "cap_purple": {
+          "px": [
+            200.0,
+            96.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            -33.2176,
+            33.5605
+          ]
+        }
+      },
+      "arc": {
+        "short_arc_length_deg": 42.5004,
+        "min_angular_distance_to_cap_deg_analytic": 0.0152,
+        "min_angular_distance_dense_sample": 0.0152,
+        "closest_location": "interior",
+        "cap_border_radius_deg": 1.0,
+        "clearance_to_border_deg": -0.9848,
+        "touches_or_enters_cap": true
+      },
+      "peg_envelope_membership": {
+        "West-33": {
+          "start_pink": false,
+          "end_green": true,
+          "cap_purple": true
+        },
+        "East+33": {
+          "start_pink": false,
+          "end_green": false,
+          "cap_purple": false
+        }
+      }
+    },
+    "west-return-clear.png": {
+      "cam_deg": -33.2176,
+      "pegs": {
+        "start_pink": {
+          "px": [
+            147.0,
+            108.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            -58.2054,
+            27.9246
+          ]
+        },
+        "end_green": {
+          "px": [
+            253.0,
+            108.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            -8.2298,
+            27.9246
+          ]
+        },
+        "cap_purple": {
+          "px": [
+            200.0,
+            96.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            -33.2176,
+            33.5605
+          ]
+        }
+      },
+      "arc": {
+        "short_arc_length_deg": 43.8312,
+        "min_angular_distance_to_cap_deg_analytic": 3.2432,
+        "min_angular_distance_dense_sample": 3.2432,
+        "closest_location": "interior",
+        "cap_border_radius_deg": 1.0,
+        "clearance_to_border_deg": 2.2432,
+        "touches_or_enters_cap": false
+      },
+      "peg_envelope_membership": {
+        "West-33": {
+          "start_pink": false,
+          "end_green": true,
+          "cap_purple": true
+        },
+        "East+33": {
+          "start_pink": false,
+          "end_green": false,
+          "cap_purple": false
+        }
+      }
+    },
+    "west-return-missing-end.png": {
+      "cam_deg": -33.2176,
+      "pegs": {
+        "start_pink": {
+          "px": [
+            148.53,
+            101.87
+          ],
+          "pixels": 15,
+          "lonlat": [
+            -58.2311,
+            30.999
+          ]
+        },
+        "end_green": null,
+        "cap_purple": {
+          "px": [
+            200.0,
+            96.5
+          ],
+          "pixels": 16,
+          "lonlat": [
+            -33.2176,
+            33.5605
+          ]
+        }
+      },
+      "arc": null,
+      "evidence_gap": "missing required endpoint peg"
+    }
+  }
+}

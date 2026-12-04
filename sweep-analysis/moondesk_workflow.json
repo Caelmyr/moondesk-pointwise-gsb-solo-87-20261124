@@ -1,0 +1,338 @@
+{
+  "panels": {
+    "front": {
+      "id": "acae5bd5149e495a965a52b01643d06a",
+      "title": "M90 定位核向 · datum-front 原照",
+      "revision": 1,
+      "source_hash": "4970104849bae48ef53c088e9d504cd65e487574fa55e744c307d64f948afb78",
+      "source_name": "datum-front.png"
+    },
+    "east": {
+      "id": "7e44ab1399394fd7af48e7088a09f644",
+      "title": "M90 实扫单采用 · datum-east 原照 East+33",
+      "revision": 1,
+      "source_hash": "53a6d01cde72b24e576fbce513bcfb693a9843c756ac6991b0e6ed5ab7282813",
+      "source_name": "datum-east.png"
+    }
+  },
+  "front_peg_point_readings": {
+    "orange(220,100,40) lonlat(-54,12)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 121.18,
+      "rgb": [
+        220,
+        100,
+        40
+      ],
+      "x": 88,
+      "y": 146
+    },
+    "yellow(220,188,45) lonlat(0,-18)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 184.48,
+      "rgb": [
+        220,
+        188,
+        45
+      ],
+      "x": 200,
+      "y": 219
+    },
+    "cyan(43,178,221) lonlat(54,16)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 152.4,
+      "rgb": [
+        43,
+        178,
+        221
+      ],
+      "x": 311,
+      "y": 136
+    }
+  },
+  "front_west_profile_report": {
+    "report_id": "4770cccb2d444a7b8d5806526c5dbdac",
+    "heading": "亮度剖线",
+    "rows": 94,
+    "settings": {
+      "arcsec_per_pixel": 1,
+      "bright": [
+        146,
+        95,
+        200,
+        112
+      ],
+      "dark": [
+        200,
+        95,
+        255,
+        112
+      ],
+      "disk": [
+        58,
+        33,
+        342,
+        317
+      ],
+      "inspect": [
+        92,
+        95,
+        185,
+        112
+      ],
+      "light": "a",
+      "line": [
+        92,
+        103,
+        185,
+        103
+      ],
+      "sun_side": "left",
+      "threshold": 75
+    }
+  },
+  "front_east_profile_report": {
+    "report_id": "ad512d4684124ab2b3ed1f6df82f281d",
+    "rows": 94,
+    "settings": {
+      "arcsec_per_pixel": 1,
+      "bright": [
+        146,
+        95,
+        200,
+        112
+      ],
+      "dark": [
+        200,
+        95,
+        255,
+        112
+      ],
+      "disk": [
+        58,
+        33,
+        342,
+        317
+      ],
+      "inspect": [
+        216,
+        95,
+        309,
+        112
+      ],
+      "light": "a",
+      "line": [
+        216,
+        103,
+        309,
+        103
+      ],
+      "sun_side": "left",
+      "threshold": 75
+    }
+  },
+  "east_peg_point_readings": {
+    "orange(-54,12)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 121.18,
+      "rgb": [
+        220,
+        100,
+        40
+      ],
+      "x": 61,
+      "y": 146
+    },
+    "yellow(0,-18)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 184.48,
+      "rgb": [
+        220,
+        188,
+        45
+      ],
+      "x": 127,
+      "y": 219
+    },
+    "cyan(54,16)": {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 152.4,
+      "rgb": [
+        43,
+        178,
+        221
+      ],
+      "x": 249,
+      "y": 136
+    }
+  },
+  "east_envelope_corner_readings": [
+    {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 81.92,
+      "rgb": [
+        86,
+        81,
+        79
+      ],
+      "x": 146,
+      "y": 111
+    },
+    {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 78.92,
+      "rgb": [
+        83,
+        78,
+        76
+      ],
+      "x": 253,
+      "y": 111
+    },
+    {
+      "bright": true,
+      "in_disk": true,
+      "light": "a",
+      "luma": 75.92,
+      "rgb": [
+        80,
+        75,
+        73
+      ],
+      "x": 250,
+      "y": 96
+    },
+    {
+      "bright": false,
+      "in_disk": true,
+      "light": "a",
+      "luma": 74.92,
+      "rgb": [
+        79,
+        74,
+        72
+      ],
+      "x": 150,
+      "y": 96
+    }
+  ],
+  "adopted_east_profile_report": {
+    "panel_id": "7e44ab1399394fd7af48e7088a09f644",
+    "report_id": "6138cd01c77142318a6f20b12f4c75ca",
+    "mode": "profile",
+    "heading": "亮度剖线",
+    "source": {
+      "hash": "53a6d01cde72b24e576fbce513bcfb693a9843c756ac6991b0e6ed5ab7282813",
+      "name": "datum-east.png"
+    },
+    "settings": {
+      "arcsec_per_pixel": 1,
+      "bright": [
+        146,
+        95,
+        200,
+        112
+      ],
+      "dark": [
+        200,
+        95,
+        255,
+        112
+      ],
+      "disk": [
+        58,
+        33,
+        342,
+        317
+      ],
+      "inspect": [
+        146,
+        95,
+        255,
+        112
+      ],
+      "light": "a",
+      "line": [
+        146,
+        103,
+        255,
+        103
+      ],
+      "sun_side": "left",
+      "threshold": 75
+    },
+    "row_count": 110,
+    "first_rows": [
+      {
+        "bright": true,
+        "distance_arcsec": 0.0,
+        "in_disk": true,
+        "luma": 77.92,
+        "x": 146,
+        "y": 103
+      },
+      {
+        "bright": true,
+        "distance_arcsec": 1.0,
+        "in_disk": true,
+        "luma": 78.92,
+        "x": 147,
+        "y": 103
+      },
+      {
+        "bright": true,
+        "distance_arcsec": 2.0,
+        "in_disk": true,
+        "luma": 78.92,
+        "x": 148,
+        "y": 103
+      }
+    ],
+    "last_rows": [
+      {
+        "bright": true,
+        "distance_arcsec": 107.0,
+        "in_disk": true,
+        "luma": 77.92,
+        "x": 253,
+        "y": 103
+      },
+      {
+        "bright": true,
+        "distance_arcsec": 108.0,
+        "in_disk": true,
+        "luma": 78.92,
+        "x": 254,
+        "y": 103
+      },
+      {
+        "bright": true,
+        "distance_arcsec": 109.0,
+        "in_disk": true,
+        "luma": 78.92,
+        "x": 255,
+        "y": 103
+      }
+    ],
+    "all_rows_in_disk": true,
+    "luma_min": 77.92,
+    "luma_max": 105.92
+  },
+  "final_panel_revision": 3
+}

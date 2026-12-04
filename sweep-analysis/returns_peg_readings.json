@@ -1,0 +1,167 @@
+{
+  "west-return-clear.png": {
+    "start_pink": {
+      "px": [
+        147,
+        108
+      ],
+      "rgb": [
+        250,
+        66,
+        140
+      ]
+    },
+    "end_green": {
+      "px": [
+        253,
+        108
+      ],
+      "rgb": [
+        67,
+        251,
+        126
+      ]
+    },
+    "cap_purple": {
+      "px": [
+        200,
+        96
+      ],
+      "rgb": [
+        149,
+        96,
+        255
+      ]
+    }
+  },
+  "west-return-cap-crossing.png": {
+    "start_pink": {
+      "px": [
+        149,
+        102
+      ],
+      "rgb": [
+        250,
+        66,
+        140
+      ]
+    },
+    "end_green": {
+      "px": [
+        251,
+        102
+      ],
+      "rgb": [
+        67,
+        251,
+        126
+      ]
+    },
+    "cap_purple": {
+      "px": [
+        200,
+        96
+      ],
+      "rgb": [
+        149,
+        96,
+        255
+      ]
+    }
+  },
+  "west-return-missing-end.png": {
+    "start_pink": {
+      "px": [
+        149,
+        102
+      ],
+      "rgb": [
+        250,
+        66,
+        140
+      ]
+    },
+    "end_green": null,
+    "cap_purple": {
+      "px": [
+        200,
+        96
+      ],
+      "rgb": [
+        149,
+        96,
+        255
+      ]
+    }
+  },
+  "east-return-clear.png": {
+    "start_pink": {
+      "px": [
+        147,
+        108
+      ],
+      "rgb": [
+        250,
+        66,
+        140
+      ]
+    },
+    "end_green": {
+      "px": [
+        253,
+        108
+      ],
+      "rgb": [
+        67,
+        251,
+        126
+      ]
+    },
+    "cap_purple": {
+      "px": [
+        200,
+        96
+      ],
+      "rgb": [
+        149,
+        96,
+        255
+      ]
+    }
+  },
+  "east-return-cap-crossing.png": {
+    "start_pink": {
+      "px": [
+        149,
+        102
+      ],
+      "rgb": [
+        250,
+        66,
+        140
+      ]
+    },
+    "end_green": {
+      "px": [
+        252,
+        102
+      ],
+      "rgb": [
+        67,
+        251,
+        126
+      ]
+    },
+    "cap_purple": {
+      "px": [
+        200,
+        96
+      ],
+      "rgb": [
+        149,
+        96,
+        255
+      ]
+    }
+  }
+}

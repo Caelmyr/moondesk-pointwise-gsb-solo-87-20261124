@@ -1,0 +1,57 @@
+{
+  "east-return-cap-crossing.png": {
+    "closest_point_lonlat": [
+      33.0288,
+      33.5868
+    ],
+    "distance_to_cap_center_deg": 0.0263,
+    "clearance_to_1deg_border_deg": -0.9737,
+    "location": "interior",
+    "cap_center_lonlat": [
+      33.0289,
+      33.5605
+    ]
+  },
+  "east-return-clear.png": {
+    "closest_point_lonlat": [
+      33.0289,
+      30.3173
+    ],
+    "distance_to_cap_center_deg": 3.2432,
+    "clearance_to_1deg_border_deg": 2.2432,
+    "location": "interior",
+    "cap_center_lonlat": [
+      33.0289,
+      33.5605
+    ]
+  },
+  "west-return-cap-crossing.png": {
+    "closest_point_lonlat": [
+      -33.2176,
+      33.5453
+    ],
+    "distance_to_cap_center_deg": 0.0152,
+    "clearance_to_1deg_border_deg": -0.9848,
+    "location": "interior",
+    "cap_center_lonlat": [
+      -33.2176,
+      33.5605
+    ]
+  },
+  "west-return-clear.png": {
+    "closest_point_lonlat": [
+      -33.2176,
+      30.3173
+    ],
+    "distance_to_cap_center_deg": 3.2432,
+    "clearance_to_1deg_border_deg": 2.2432,
+    "location": "interior",
+    "cap_center_lonlat": [
+      -33.2176,
+      33.5605
+    ]
+  },
+  "west-return-missing-end.png": {
+    "evidence_gap": "missing endpoint"
+  }
+}

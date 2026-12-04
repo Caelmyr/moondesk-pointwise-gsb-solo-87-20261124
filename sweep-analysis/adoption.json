@@ -1,0 +1,338 @@
+{
+  "actual_camera_meridians": {
+    "datum-east.png": 33.0289,
+    "datum-front.png": 0.0138,
+    "datum-west.png": -33.2176,
+    "east-return-cap-crossing.png": 33.0289,
+    "east-return-clear.png": 33.0289,
+    "west-return-cap-crossing.png": -33.2176,
+    "west-return-clear.png": -33.2176,
+    "west-return-missing-end.png": -33.2176
+  },
+  "adoption_checks": {
+    "datum-front.png": {
+      "cam_deg": 0.0138,
+      "rig_range_ok": true,
+      "envelopes": {
+        "West-33": {
+          "min_mu_over_closed_envelope": 0.439154,
+          "guard": 0.65,
+          "margin": -0.210846,
+          "passes": false,
+          "corner_mu": {
+            "lon-58,lat27": 0.47198,
+            "lon-58,lat34": 0.439154,
+            "lon-8,lat27": 0.882305,
+            "lon-8,lat34": 0.820942
+          }
+        },
+        "East+33": {
+          "min_mu_over_closed_envelope": 0.439492,
+          "guard": 0.65,
+          "margin": -0.210508,
+          "passes": false,
+          "corner_mu": {
+            "lon8,lat27": 0.882365,
+            "lon8,lat34": 0.820997,
+            "lon58,lat27": 0.472344,
+            "lon58,lat34": 0.439492
+          }
+        }
+      }
+    },
+    "datum-west.png": {
+      "cam_deg": -33.2176,
+      "rig_range_ok": true,
+      "envelopes": {
+        "West-33": {
+          "min_mu_over_closed_envelope": 0.750027,
+          "guard": 0.65,
+          "margin": 0.100027,
+          "passes": true,
+          "corner_mu": {
+            "lon-58,lat27": 0.80895,
+            "lon-58,lat34": 0.752688,
+            "lon-8,lat27": 0.80609,
+            "lon-8,lat34": 0.750027
+          }
+        },
+        "East+33": {
+          "min_mu_over_closed_envelope": -0.018933,
+          "guard": 0.65,
+          "margin": -0.668933,
+          "passes": false,
+          "corner_mu": {
+            "lon8,lat27": 0.670226,
+            "lon8,lat34": 0.623612,
+            "lon58,lat27": -0.018933,
+            "lon58,lat34": -0.017617
+          }
+        }
+      }
+    },
+    "datum-east.png": {
+      "cam_deg": 33.0289,
+      "rig_range_ok": true,
+      "envelopes": {
+        "West-33": {
+          "min_mu_over_closed_envelope": -0.016,
+          "guard": 0.65,
+          "margin": -0.666,
+          "passes": false,
+          "corner_mu": {
+            "lon-58,lat27": -0.016,
+            "lon-58,lat34": -0.014887,
+            "lon-8,lat27": 0.672156,
+            "lon-8,lat34": 0.625408
+          }
+        },
+        "East+33": {
+          "min_mu_over_closed_envelope": 0.751186,
+          "guard": 0.65,
+          "margin": 0.101186,
+          "passes": true,
+          "corner_mu": {
+            "lon8,lat27": 0.807336,
+            "lon8,lat34": 0.751186,
+            "lon58,lat27": 0.807716,
+            "lon58,lat34": 0.75154
+          }
+        }
+      }
+    }
+  },
+  "projected_envelope_pixels": {
+    "datum-east.png": {
+      "West-33": {
+        "corner_pixels": [
+          [
+            73.5,
+            110.53,
+            false
+          ],
+          [
+            116.95,
+            110.53,
+            true
+          ],
+          [
+            122.72,
+            95.59,
+            true
+          ],
+          [
+            82.3,
+            95.59,
+            false
+          ]
+        ],
+        "bbox_int": [
+          73,
+          95,
+          124,
+          112
+        ],
+        "all_visible": false
+      },
+      "East+33": {
+        "corner_pixels": [
+          [
+            146.47,
+            110.53,
+            true
+          ],
+          [
+            253.41,
+            110.53,
+            true
+          ],
+          [
+            249.7,
+            95.59,
+            true
+          ],
+          [
+            150.19,
+            95.59,
+            true
+          ]
+        ],
+        "bbox_int": [
+          146,
+          95,
+          255,
+          112
+        ],
+        "all_visible": true
+      }
+    },
+    "datum-west.png": {
+      "West-33": {
+        "corner_pixels": [
+          [
+            146.96,
+            110.53,
+            true
+          ],
+          [
+            253.91,
+            110.53,
+            true
+          ],
+          [
+            250.16,
+            95.59,
+            true
+          ],
+          [
+            150.65,
+            95.59,
+            true
+          ]
+        ],
+        "bbox_int": [
+          146,
+          95,
+          255,
+          112
+        ],
+        "all_visible": true
+      },
+      "East+33": {
+        "corner_pixels": [
+          [
+            283.37,
+            110.53,
+            true
+          ],
+          [
+            326.49,
+            110.53,
+            false
+          ],
+          [
+            317.7,
+            95.59,
+            false
+          ],
+          [
+            277.57,
+            95.59,
+            true
+          ]
+        ],
+        "bbox_int": [
+          277,
+          95,
+          328,
+          112
+        ],
+        "all_visible": false
+      }
+    },
+    "datum-front.png": {
+      "West-33": {
+        "corner_pixels": [
+          [
+            92.69,
+            110.53,
+            true
+          ],
+          [
+            182.36,
+            110.53,
+            true
+          ],
+          [
+            183.59,
+            95.59,
+            true
+          ],
+          [
+            100.15,
+            95.59,
+            true
+          ]
+        ],
+        "bbox_int": [
+          92,
+          95,
+          185,
+          112
+        ],
+        "all_visible": true
+      },
+      "East+33": {
+        "corner_pixels": [
+          [
+            217.58,
+            110.53,
+            true
+          ],
+          [
+            307.28,
+            110.53,
+            true
+          ],
+          [
+            299.82,
+            95.59,
+            true
+          ],
+          [
+            216.36,
+            95.59,
+            true
+          ]
+        ],
+        "bbox_int": [
+          216,
+          95,
+          309,
+          112
+        ],
+        "all_visible": true
+      }
+    }
+  },
+  "combined_band_evidence": {
+    "datum-east.png": {
+      "cam_deg": 33.0289,
+      "lon_band_minus58_to_58_lat27_to_34": {
+        "visible_fraction": 0.9911,
+        "fraction_meeting_guard": 0.568192,
+        "west_envelope_guard_fraction": null,
+        "east_envelope_guard_fraction": null
+      },
+      "West-33": {
+        "visible_fraction": 0.979402,
+        "fraction_meeting_guard": 0.011041,
+        "min_mu": -0.016
+      },
+      "East+33": {
+        "visible_fraction": 1.0,
+        "fraction_meeting_guard": 1.0,
+        "min_mu": 0.751186
+      }
+    },
+    "datum-west.png": {
+      "cam_deg": -33.2176,
+      "lon_band_minus58_to_58_lat27_to_34": {
+        "visible_fraction": 0.989501,
+        "fraction_meeting_guard": 0.566566,
+        "west_envelope_guard_fraction": null,
+        "east_envelope_guard_fraction": null
+      },
+      "West-33": {
+        "visible_fraction": 1.0,
+        "fraction_meeting_guard": 1.0,
+        "min_mu": 0.750027
+      },
+      "East+33": {
+        "visible_fraction": 0.975602,
+        "fraction_meeting_guard": 0.009228,
+        "min_mu": -0.018933
+      }
+    }
+  }
+}
